@@ -1,0 +1,7 @@
+It’s built to be CSV‑driven and modular, so you can load up to 10 BTC and 10 SOL datasets, or pull fresh daily closes from CoinGecko, and have them automatically merged, cleaned, and stored locally. From there, it offers:
+• 	Feature‑rich modelling — a baseline BTC→SOL regression and an optional hybrid TensorFlow.js model with technical indicators (RSI, MACD, SMAs, Bollinger Bands) and now your Market Mood metrics.
+• 	Forecasting — next‑day and week‑ahead return estimates with confidence bands.
+• 	Backtesting & analytics — equity curves, CAGR, volatility, Sharpe, win rate, drawdown, plus return histograms.
+• 	Advanced testing — walk‑forward analysis, parameter sweeps, and live paper‑trading with persistent session state.
+• 	Market Mood panel — live global market cap, BTC dominance, Fear & Greed, Avg RSI, and Alt Season score, all CORS‑safe.
+Everything runs entirely in the browser — no backend — with persistence via  and an “Embed Data” option so you can save a portable HTML snapshot of your current dataset and results. It’s essentially your personal, portable crypto research lab, designed for speed, resilience, and extensibility.
